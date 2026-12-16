@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Best Online Food Delivery Service in Amravati | Myfastmeal.com</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ========== Navbar ========== -->
+  <nav id="navbar">
+    <div id="logo">
+      <img src="logo.png" alt="Myfastmeal.com"/>
+    </div>
+    <ul>
+      <li class="item"><a href="#home">Home</a></li>
+      <li class="item"><a href="#services-container">Services</a></li>
+      <li class="item"><a href="#menu">Menu</a></li>
+      <li class="item"><a href="#client-section">Our Clients</a></li>
+      <li class="item"><a href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== Home Section ========== -->
+  <section id="home">
+    <h1 class="h-primary">Welcome to MyOnlineFood</h1>
+    <p>Enjoy fresh and delicious meals delivered to your doorstep!</p>
+    <p>Fast delivery | Quality ingredients | Affordable prices</p>
+    <a href="#menu"><button class="btn">Order Now</button></a>
+  </section>
+
+  <!-- ========== Services Section ========== -->
+  <section id="services-container">
+    <h1 class="h-primary center">Our Services</h1>
+    <div id="services">
+      <div class="box">
+        <img src="image/1png.png" alt="Food Ordering"/>
+        <h2 class="h-secondary center">Food Ordering</h2>
+        <p class="center">Order your favorite meals quickly and easily from our platform.</p>
+      </div>
+      <div class="box">
+        <img src="image/2png.jpeg" alt="Food Catering"/>
+        <h2 class="h-secondary center">Food Catering</h2>
+        <p class="center">Professional catering for events and gatherings of any size.</p>
+      </div>
+      <div class="box">
+        <img src="image/3png.png" alt="Bulk Ordering"/>
+        <h2 class="h-secondary center">Bulk Ordering</h2>
+        <p class="center">Place large orders for parties, offices, or functions with ease.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Menu Section ========== -->
+  <section id="menu">
+    <h1 class="h-primary center">Our Menu</h1>
+    <form id="order-form">
+      <div id="menu-items">
+        <div class="box">
+          <img src="image/pizza.jpg" alt="Pizza"/>
+          <h2 class="h-secondary center">Margherita Pizza</h2>
+          <p class="center">Cheesy delight with fresh tomatoes and basil.</p>
+          <div class="center">
+            <label>Quantity:</label>
+            <input type="number" name="items[Margherita Pizza]" min="0" max="10" value="0" />
+          </div>
+        </div>
+        <div class="box">
+          <img src="image/burger.jpg" alt="Burger"/>
+          <h2 class="h-secondary center">Veggie Burger</h2>
+          <p class="center">Crispy patty with lettuce, tomato, and special sauce.</p>
+          <div class="center">
+            <label>Quantity:</label>
+            <input type="number" name="items[Veggie Burger]" min="0" max="10" value="0" />
+          </div>
+        </div>
+        <div class="box">
+          <img src="image/pasta.jpg" alt="Pasta"/>
+          <h2 class="h-secondary center">Creamy Pasta</h2>
+          <p class="center">Italian-style pasta with rich Alfredo sauce.</p>
+          <div class="center">
+            <label>Quantity:</label>
+            <input type="number" name="items[Creamy Pasta]" min="0" max="10" value="0" />
+          </div>
+        </div>
+      </div>
+
+      <!-- ========== Contact Section ========== -->
+      <section id="contact">
+        <h1 class="h-primary center">Contact & Delivery Info</h1>
+        <div id="contact-box">
+          <div>
+            <div class="form-group">
+              <label for="name">Name:</label>
+              <input type="text" name="name" id="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input type="email" name="email" id="email" placeholder="Enter your email" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number:</label>
+              <input type="text" name="phone" id="phone" placeholder="Enter your phone"/>
+            </div>
+            <div class="form-group">
+              <label for="address">Delivery Address:</label>
+              <input type="text" name="address" id="address" placeholder="Enter your address"/>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject:</label>
+              <input type="text" name="subject" id="subject" placeholder="Subject of your message" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message:</label>
+              <textarea name="message" id="message" cols="50" rows="5" placeholder="Your message or order details" required></textarea>
+            </div>
+            <div class="form-group center">
+              <button class="btn" type="submit" name="send">Place Order</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </form>
+  </section>
+
+  <!-- ========== Clients Section ========== -->
+  <section id="client-section">
+    <h1 class="h-primary center">Our Clients</h1>
+    <div id="clients">
+      <div class="client-item"><img src="image/logo1.png" alt="Client 1" /></div>
+      <div class="client-item"><img src="image/logo2.png" alt="Client 2" /></div>
+      <div class="client-item"><img src="image/logo3.png" alt="Client 3" /></div>
+      <div class="client-item"><img src="image/logo4.png" alt="Client 4" /></div>
+    </div>
+  </section>
+
+  <!-- ========== Footer ========== -->
+  <footer>
+    <div id="center">
+      Copyright &copy; www.myonlinefood.com. All rights reserved
+    </div>
+  </footer>
+
+  <!-- ========== JavaScript ========== -->
+  <script>
+    const prices = {
+      "Margherita Pizza": 200,
+      "Veggie Burger": 120,
+      "Creamy Pasta": 180
+    };
+
+    document.getElementById('order-form').addEventListener('submit', function(e){
+      e.preventDefault();
+
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const phone = document.getElementById('phone').value;
+      const address = document.getElementById('address').value;
+      const subject = document.getElementById('subject').value;
+      const message = document.getElementById('message').value;
+
+      const items = document.querySelectorAll('#menu-items input[type="number"]');
+      let orderSummary = '';
+      let totalQty = 0;
+      let totalPrice = 0;
+
+      items.forEach(item => {
+        const qty = parseInt(item.value);
+        if(qty > 0){
+          const itemName = item.name.match(/\[(.*)\]/)[1];
+          const price = prices[itemName] * qty;
+          orderSummary += `${itemName}: ${qty} x ₹${prices[itemName]} = ₹${price}\n`;
+          totalQty += qty;
+          totalPrice += price;
+        }
+      });
+
+      if(totalQty === 0){
+        alert('Please select at least one item.');
+        return;
+      }
+
+      alert(
+        `Order Placed Successfully!\n\nCustomer: ${name}\nEmail: ${email}\nPhone: ${phone}\nAddress: ${address}\n\nOrder Details:\n${orderSummary}\nTotal Price: ₹${totalPrice}\nMessage: ${message}`
+      );
+
+      this.reset();
+    });
+  </script>
+</body>
+</html>

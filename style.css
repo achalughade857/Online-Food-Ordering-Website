@@ -1,0 +1,340 @@
+/* ========== CSS Reset ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========== Root Variables ========== */
+:root {
+    --navbar-height: 59px;
+    --primary-color: brown;
+    --secondary-color: white;
+    --font-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ========== Global Styles ========== */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-primary);
+    line-height: 1.6;
+}
+
+/* ========== Navbar ========== */
+#navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 0 20px;
+}
+
+#navbar::before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: black;
+    z-index: -1;
+    opacity: 0.7;
+}
+
+#logo {
+    padding: 10px 0;
+}
+
+#logo img {
+    height: 60px;
+}
+
+#navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+#navbar ul li {
+    font-size: 1.1rem;
+}
+
+#navbar ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+#navbar ul li a:hover,
+#navbar ul li a:focus {
+    background-color: white;
+    color: black;
+    transform: scale(1.05);
+    outline: none;
+}
+
+/* ========== Home Section ========== */
+#home {
+    display: flex;
+    flex-direction: column;
+    padding: 3px 200px;
+    height: 550px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    color: #fff;
+}
+
+#home::before {
+    content: "";
+    background: url(../bg1.jpg) no-repeat center center/cover;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    opacity: 0.89;
+}
+
+#home h1 {
+    color: rgb(221, 96, 96);
+    font-size: 3.5rem;
+}
+
+#home p {
+    color: rgb(255, 200, 200);
+    font-size: 1.3rem;
+}
+
+/* ========== Button Styling ========== */
+.btn {
+    padding: 10px 25px;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    border: 2px solid white;
+    border-radius: 10px;
+    background-color: var(--primary-color);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background-color: white;
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+    transform: scale(1.05);
+}
+
+/* ========== Services Section ========== */
+#services-container {
+    padding: 40px 20px;
+    background-color: #fff;
+}
+
+#services {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.box {
+    background-color: #f2f2f2;
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px solid brown;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}
+
+.box img {
+    height: 160px;
+    margin-bottom: 15px;
+}
+
+/* ========== Menu Section ========== */
+#menu {
+    background-color: #fff;
+    padding: 40px 20px;
+}
+
+#menu-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* ========== Clients Section ========== */
+#client-section {
+    position: relative;
+    padding: 50px 0;
+}
+
+#client-section::before {
+    content: "";
+    position: absolute;
+    background: url(../bg.jpg) no-repeat center center/cover;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.4;
+    top: 0;
+    left: 0;
+}
+
+#clients {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.client-item {
+    padding: 20px;
+}
+
+#clients img {
+    height: 100px;
+    transition: transform 0.3s;
+}
+
+#clients img:hover {
+    transform: scale(1.1);
+}
+
+/* ========== Contact Section ========== */
+#contact {
+    position: relative;
+    padding: 50px 20px;
+}
+
+#contact::before {
+    content: "";
+    position: absolute;
+    background: url(../contact.jpg) no-repeat center center/cover;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.7;
+    top: 0;
+    left: 0;
+}
+
+#contact-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#contact-box form {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-size: 1.2rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* ========== Footer ========== */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px 20px;
+    font-size: 1rem;
+}
+
+/* ========== Utility Classes ========== */
+.h-primary {
+    font-size: 2.8rem;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.h-secondary {
+    font-size: 1.8rem;
+    padding: 12px 0;
+    text-align: center;
+}
+
+.center {
+    text-align: center;
+}
+
+/* ========== Responsive Design ========== */
+@media (max-width: 768px) {
+    #navbar {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    #navbar ul {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #home {
+        padding: 20px;
+        height: auto;
+    }
+
+    #services, #menu-items {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box {
+        width: 90%;
+    }
+
+    .h-primary {
+        font-size: 2.2rem;
+    }
+
+    .h-secondary {
+        font-size: 1.5rem;
+    }
+}
+/* Style quantity inputs inside menu */
+#menu-items input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    margin-top: 5px;
+    font-size: 1rem;
+    text-align: center;
+}
